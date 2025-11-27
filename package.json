@@ -1,0 +1,33 @@
+{
+  "name": "ecommerce-app",
+  "version": "1.0.0",
+  "description": "Simple ecommerce with vanilla JS",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js",
+    "init-db": "node server/initDB.js",
+    "test": "echo \"No tests specified\" && exit 0",
+    "build": "npm install",
+    "deploy": "npm run build && npm start"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "helmet": "^7.2.0",
+    "jsonwebtoken": "^9.0.0",
+    "multer": "^2.0.2",
+    "mysql2": "^3.6.0",
+    "nodemailer": "^7.0.11",
+    "sequelize": "^6.28.0",
+    "stripe": "^12.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
